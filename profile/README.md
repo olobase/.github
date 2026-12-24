@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**An open source knowledge graph server for structured, sourced data.**
+**An open source knowledge graph database for structured, sourced data.**
 
 Olobase stores what you know as a graph of linked facts, in many languages, with sources and a full revision history. Edit it like a wiki, query it with SPARQL, build on it with a REST API. It follows the data model of Wikibase, the software behind Wikidata, and runs as one small server on PostgreSQL, with QLever for SPARQL.
 

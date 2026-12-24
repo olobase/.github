@@ -1,6 +1,6 @@
 # .github
 
-Organization-wide files for [Olobase](https://github.com/olobase), an open source knowledge graph server.
+Organization-wide files for [Olobase](https://github.com/olobase), an open source knowledge graph database.
 
 | Path | |
 |---|---|
